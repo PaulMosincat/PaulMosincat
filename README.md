@@ -114,6 +114,40 @@ Compared approaches such as AI-driven systems, biomimicry-based planning, and tr
 
 ---
 
+## Experience
+
+### Software Development Virtual Intern
+
+**MetroBlue Tech Systems Ltd**  
+**Timeline:** Jun 2026 - Aug 2026  
+**Location:** Remote
+
+Participated in software development meetings focused on project planning, team updates, and task coordination while building exposure to front-end development, application testing, documentation, and technical presentation work.
+
+**Highlights:**
+- Learned introductory **TypeScript** and **React.js** concepts to support front-end development tasks
+- Built a simple functional **WordPress** website in a local development environment
+- Assisted with app testing and documented observations for the project team
+- Created technical presentations on **CSS fundamentals**, software development workflows, web applications, and basic cybersecurity concepts
+
+**Focus areas:** front-end development, TypeScript, React.js, WordPress, testing, technical communication
+
+### Smart IoT Research Apprentice
+
+**Illinois Tech Computing Volunteer Brigade**  
+**Timeline:** May 2026 - Jun 2026
+
+Participated in Smart IoT Lab work focused on inventory automation, infrastructure organization, hardware tracking, and technical documentation.
+
+**Highlights:**
+- Tested barcode scanning and OCR workflows for enterprise hardware identification
+- Assisted with server inventory organization and infrastructure documentation
+- Conducted iterative hardware and software validation through testing and troubleshooting
+
+**Focus areas:** IoT systems, barcode/OCR workflows, server inventory, infrastructure documentation
+
+---
+
 ## Certifications & Training
 
 - **Schneider Electric Technical Training:** Electrical Fundamentals & Power Systems, Industrial Automation, DC & Networking, Energy Efficiency
