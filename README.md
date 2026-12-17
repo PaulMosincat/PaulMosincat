@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology** in Chicago. My minor in **Circuits & Systems** gives me a chance to explore how software controls physical devices.
+I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology**. I am minoring in **Circuits & Systems** and specializing in **Information & Knowledge Management Systems**.
 
 In the **Smart IoT Lab**, I built a Python tool to read hard drive labels and log inventory. After testing it on **80+ drives**, I found that damaged labels could lead to incorrect readings. I added a manual check so someone could verify uncertain results before they went into the inventory.
 
