@@ -203,7 +203,6 @@ Participated in Smart IoT Lab work focused on inventory automation, infrastructu
 
 ## Certifications & Training
 
-- **Schneider Electric Certifications:** Industrial Automation & Control Systems, Industrial Safety & Field Operations
 - **Schneider Electric Technical Training:** Electrical Fundamentals & Power Systems, Industrial Automation, DC & Networking, Energy Efficiency
 - **AWS Cloud Foundations**
 - **Drupal CMS Certification**
