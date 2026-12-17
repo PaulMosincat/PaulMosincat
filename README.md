@@ -11,9 +11,13 @@
 
 I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology**. I'm pursuing a minor in Circuits & Systems and a specialization in Information & Knowledge Management Systems.
 
-I enjoy building and testing systems that connect software and hardware. In the Smart IoT Lab, I built a Python inventory scanner and tested it on **80+ hard drives**. When the scanner misread damaged labels, I added a manual review step.
+What draws me to **research and development (R&D)** is the chance to build a prototype, find out where it falls short, and use what I learn to improve it. In the Smart IoT Lab, I built a Python tool to read barcodes and printed text from hard drive labels. Testing it on **80+ drives** showed me how easily damaged labels could lead to inventory errors, so I added a manual review step for uncertain scans.
 
-I'm seeking internships in embedded software, industrial automation, systems testing, or energy technology.
+I explored a similar question in healthcare. How could clinicians check an AI suggestion against the original recording? Through Northwestern FORGE, my four-person team worked with QuickSlot Health on **Meridian**, a telehealth review prototype. I reviewed clinical research and built an interface to show how clinicians could find and replay relevant moments in a session.
+
+My interest in hardware has taken me from writing games in RISC-V assembly to building a traffic light controller on an FPGA. As an Open Avenues Build Fellow, I also traced how power reached industrial motors using single-line diagrams and documented a discrepancy in the drawings.
+
+I'm looking for internships in **R&D, embedded software, industrial automation, systems testing, or energy technology**.
 
 ---
 
