@@ -9,13 +9,11 @@
 
 ## About Me
 
-I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology**. I am minoring in **Circuits & Systems** and specializing in **Information & Knowledge Management Systems**.
+I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology**. I'm pursuing a minor in Circuits & Systems and a specialization in Information & Knowledge Management Systems.
 
-In the **Smart IoT Lab**, I built a Python tool to read hard drive labels and log inventory. After testing it on **80+ drives**, I found that damaged labels could lead to incorrect readings. I added a manual check so someone could verify uncertain results before they went into the inventory.
+I enjoy building and testing systems that connect software and hardware. In the Smart IoT Lab, I built a Python inventory scanner and tested it on **80+ hard drives**. When the scanner misread damaged labels, I added a manual review step.
 
-I've also built a traffic light controller on an FPGA and traced power distribution using single-line diagrams.
-
-I'm looking for internships in **embedded software, industrial automation, systems testing, or energy technology**.
+I'm seeking internships in embedded software, industrial automation, systems testing, or energy technology.
 
 ---
 
