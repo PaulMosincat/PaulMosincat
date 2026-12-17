@@ -10,11 +10,13 @@
 
 ## About Me
 
-I'm **Paul Mosincat**, a Computer Science student at **Illinois Institute of Technology** with a minor in **Circuits & Systems** and a specialization in **Information & Knowledge Management Systems**.
+I'm **Paul Mosincat**, a computer science student at **Illinois Institute of Technology** in Chicago. My minor in **Circuits & Systems** gives me a chance to explore how software controls physical devices.
 
-I like building software that interacts with hardware, from reading labels on enterprise hard drives to programming a traffic light controller on an FPGA. I'm especially interested in **automation, IoT, and infrastructure**.
+In the **Smart IoT Lab**, I built a Python tool to read hard drive labels and log inventory. After testing it on **80+ drives**, I found that damaged labels could lead to incorrect readings. I added a manual check so someone could verify uncertain results before they went into the inventory.
 
-I'm looking for internships in **embedded software, industrial automation, systems testing, and energy technology**.
+I've also built a traffic light controller on an FPGA and traced power distribution using single-line diagrams.
+
+I'm looking for internships in **embedded software, industrial automation, systems testing, or energy technology**.
 
 ---
 
@@ -66,10 +68,6 @@ Expected Graduation: **Spring 2028**
 
 ![Codex](https://img.shields.io/badge/Codex-155E75?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-B45332?style=for-the-badge)
-![Qwen Code](https://img.shields.io/badge/Qwen_Code-615CED?style=for-the-badge)
-![OpenSpec](https://img.shields.io/badge/OpenSpec-0369A1?style=for-the-badge)
-
-For [vendor model approval](https://github.com/PaulMosincat/vendor-model-approval), I set up a shared GitHub workflow with OpenSpec proposals and Markdown handoff notes. Teammates can pick up the same tasks in Codex, Claude Code, or Qwen Code and review changes through pull requests.
 
 ### Areas of Interest
 
